@@ -1,0 +1,36 @@
+{
+  "name": "langchain-ts-playground",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup-check": "tsx --env-file-if-exists=.env scripts/setup-check.ts",
+    "lesson": "tsx --env-file-if-exists=.env scripts/run-lesson.ts",
+    "lessons": "tsx --env-file-if-exists=.env scripts/run-all.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@langchain/classic": "1.0.62",
+    "@langchain/core": "1.5.1",
+    "@langchain/google-genai": "2.3.7",
+    "@langchain/groq": "1.3.2",
+    "@langchain/langgraph": "1.7.5",
+    "@langchain/langgraph-checkpoint-postgres": "1.1.4",
+    "@langchain/openai": "1.8.5",
+    "@langchain/pgvector": "0.1.0",
+    "@langchain/textsplitters": "1.0.2",
+    "axios": "1.21.1",
+    "langchain": "1.6.8",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/pg": "8.23.1",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
